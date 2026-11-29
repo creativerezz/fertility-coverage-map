@@ -1,5 +1,29 @@
 # SEO Research Log - Fertility Coverage Map
 
+## 2026-11-29
+
+**New findings:**
+- No material changes to guidance or law. DMHC revised APL 25-021 (Oct 5, 2026; revisions effective for contracts issued/amended/renewed on or after July 1, 2027) and companion SB 729 FAQ (Oct 5, 2026) remain current. Blue Shield of California SB 729 External FAQs (updated Oct 13, 2026) continue to note active review of the revised guidance; any benefit changes subject to DMHC approval. Core SB 729 requirements (in effect for contracts issued/amended/renewed on or after Jan 1, 2026) unchanged.
+- Illinois fertility mandate expansion under P.A. 103-751 remains in effect for group policies issued or renewed on or after January 1, 2026 (no employee size threshold; includes IVF, surgical sperm extraction, PGT). No new state mandates or significant bill advances identified.
+- Consistent reporting across sources that elective/social egg freezing is not covered under SB 729; only medically necessary fertility preservation (e.g., iatrogenic) is required. SF Standard (Jan 1, 2026) and clinic guides reiterate this distinction.
+- No new court rulings, major news, or guidance changes affecting fertility insurance mandates or egg freezing coverage.
+
+**Sources:**
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/APL25-021ImplementationofSenateBill729(2024)-REVISED(10_5_2026).pdf
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/SB729FrequentlyAskedQuestions.pdf
+- https://www.blueshieldca.com/content/dam/bsca/en/broker/unauth/documents/SB729-FAQs-External.pdf
+- https://www.dmhc.ca.gov/LicensingReporting/HealthPlanLicensing/AllPlanLetters.aspx
+- https://sfstandard.com/2026/01/01/women-electing-freeze-their-eggs-as-normal-part-life-planning/
+- Illinois: 215 ILCS 5/356m (P.A. 103-751); EasyRCM guide (Nov 27, 2026)
+- State overviews: Maven Clinic, INCIID, Family Inceptions, Resolve, Keenan, LA Times (Sept 27) on gaps.
+
+**Content gaps / keyword opportunities:**
+- Top results for ‘does California insurance cover egg freezing 2026’, ‘SB 729 coverage’, ‘state fertility insurance mandate map 2026’ continue to be dominated by clinic explainers (Laurel Fertility, Gen 5 Fertility, SCRC, Center for Reproduction), Resolve FAQ, LegalClarity, Family Inceptions guide, and interactive maps (Maven Clinic, INCIID).
+- Opportunities: Clear medical vs. elective egg freezing distinction under SB 729; mid-2027 APL revision implications for renewals; Illinois 2026 expansion details; ERISA self-funded exemptions; plan renewal timing and CalPERS July 2027 start; real-world eligibility barriers.
+
+**Suggested next:**
+- Blog post clarifying medical vs. elective egg freezing coverage under California SB 729 (and contrasting with medical-necessity-only FP mandates in other states). Map annotation on Illinois 2026 expansion if not already current. Continue monitoring carrier APL implementations ahead of July 1, 2027.
+
 ## 2026-11-25
 
 **New findings:**
