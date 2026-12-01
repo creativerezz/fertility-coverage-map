@@ -1,5 +1,25 @@
 # SEO Research Log - Fertility Coverage Map
 
+## 2026-12-01
+
+**New findings:**
+- No material changes to guidance or law. DMHC revised APL 25-021 (Oct 5, 2026; revisions effective for contracts issued/amended/renewed on or after July 1, 2027) and companion SB 729 FAQ (Oct 5, 2026) remain current. Blue Shield of California SB 729 External FAQs (updated Oct 13, 2026) continue to note active review of the revised guidance; any benefit changes subject to DMHC approval. Core SB 729 requirements (in effect for contracts issued/amended/renewed on or after Jan 1, 2026) unchanged.
+- No new enacted state fertility insurance mandates, significant bill advances, court rulings, or major news impacting coverage (including egg freezing) or SB 729. Existing 2026 items and pending legislation unchanged. Federal excepted fertility benefits proposals remain under review.
+
+**Sources:**
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/APL25-021ImplementationofSenateBill729(2024)-REVISED(10_5_2026).pdf
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/SB729FrequentlyAskedQuestions.pdf
+- https://www.blueshieldca.com/content/dam/bsca/en/broker/unauth/documents/SB729-FAQs-External.pdf
+- https://www.dmhc.ca.gov/LicensingReporting/HealthPlanLicensing/AllPlanLetters.aspx
+- State overviews: Maven Clinic (ivf-map), INCIID mandate map, Family Inceptions, Resolve, MultiState, EasyRCM, LA Times (Sept 27) on gaps.
+
+**Content gaps / keyword opportunities:**
+- Top results for ‘does California insurance cover egg freezing 2026’, ‘SB 729 coverage’, ‘state fertility insurance mandate map 2026’ continue to be dominated by clinic explainers (Laurel Fertility, Gen 5 Fertility, SCRC, Center for Reproduction), Resolve FAQ, LegalClarity, Family Inceptions guide, and interactive maps (Maven Clinic, INCIID).
+- Opportunities: Clear medical vs. elective egg freezing distinction under SB 729; mid-2027 APL revision implications for renewals; ERISA self-funded exemptions; plan renewal timing and CalPERS July 2027 start; real-world eligibility barriers; donor/surrogate nuances from APL.
+
+**Suggested next:**
+- Blog post clarifying medical vs. elective egg freezing coverage under California SB 729. Continue monitoring carrier APL implementations ahead of July 1, 2027. Map annotations on other 2026 state changes if needed.
+
 ## 2026-11-29
 
 **New findings:**
