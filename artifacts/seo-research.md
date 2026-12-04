@@ -1,5 +1,28 @@
 # SEO Research Log - Fertility Coverage Map
 
+## 2026-12-04
+
+**New findings:**
+- No material changes to guidance or law. DMHC revised APL 25-021 (Oct 5, 2026; revisions effective for contracts issued/amended/renewed on or after July 1, 2027) and companion SB 729 FAQ remain current. Blue Shield of California SB 729 External FAQs (updated Oct 13, 2026) continue to note active review of the revised guidance; any benefit changes subject to DMHC approval. Core SB 729 requirements (in effect for contracts issued/amended/renewed on or after Jan 1, 2026) unchanged.
+- Hawaii Act 218 (HB 1864, signed July 9, 2026) requires standard fertility preservation coverage (per ASCO guidelines, primarily for cancer-related iatrogenic infertility; excludes storage, experimental, and third-party ART) for individual/group policies, mutual benefit societies, and HMO plans issued or renewed after December 31, 2026. No other new enacted state fertility insurance mandates, significant bill advances, court rulings, or major news impacting coverage (including egg freezing) or SB 729. Medical Daily/KFF-noted pieces (Dec 3) discuss states (including CA) barring age limits in IVF mandates, but this reflects existing or prior law, not a new change.
+- Top Google results for target queries continue dominated by the same competitors: clinic explainers (Laurel Fertility, Gen 5, SCRC, Center for Reproduction), Resolve FAQ, LegalClarity, Family Inceptions, Maven Clinic and INCIID interactive maps, LA Times gap analysis.
+
+**Sources:**
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/APL25-021ImplementationofSenateBill729(2024)-REVISED(10_5_2026).pdf
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/SB729FrequentlyAskedQuestions.pdf
+- https://www.blueshieldca.com/content/dam/bsca/en/broker/unauth/documents/SB729-FAQs-External.pdf
+- https://www.dmhc.ca.gov/LicensingReporting/HealthPlanLicensing/AllPlanLetters.aspx
+- Hawaii: https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1864&year=2026 (Act 218)
+- https://www.easyrcm.com/blog/fertility-mandate-changes-2027
+- https://www.medicaldaily.com/states-remove-age-limits-ivf-insurance-coverage-481990
+- State overviews: Maven Clinic (ivf-map), INCIID mandate map, Family Inceptions, Resolve, MultiState, LA Times (Sept 27) on gaps.
+
+**Content gaps / keyword opportunities:**
+- Same ranking competitors as prior entries. Opportunities remain: clear medical vs. elective egg freezing distinction under SB 729; mid-2027 APL revision implications for renewals and CalPERS; ERISA self-funded exemptions; plan renewal timing; real-world eligibility barriers (JCO data); donor/surrogate nuances from APL; Hawaii 2027 FP details for multi-state comparison.
+
+**Suggested next:**
+- Blog post clarifying medical vs. elective egg freezing coverage under California SB 729. Map update or annotation for Hawaii Act 218 (effective for 2027 renewals). Continue monitoring carrier APL implementations ahead of July 1, 2027.
+
 ## 2026-12-01
 
 **New findings:**
