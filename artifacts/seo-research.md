@@ -1,5 +1,32 @@
 # SEO Research Log – Fertility Coverage Map
 
+## 2026-12-18
+
+**New findings**
+- No material changes to California SB 729, DMHC guidance, or other state fertility insurance mandates since the 2026-12-12 entry. DMHC All Plan Letters page continues to list APL 25-021 — REVISED (10/5/2026) as the current guidance (revisions effective for contracts issued/amended/renewed on or after July 1, 2027). Companion FAQ also dated October 5, 2026. No newer APL or court rulings identified.
+- Blue Shield of California SB 729 External FAQ remains the version updated October 13, 2026 (notes the October 5 DMHC revision and July 1, 2027 applicability). No further updates located.
+- Other states: Utah Governor proposed a $500k revolving loan fund for IVF (Dec 17, 2026 reporting); not an insurance mandate. No new enacted laws or major bill advances affecting coverage mandates found in the review period.
+- Top Google results for target queries ("does California insurance cover egg freezing 2026", "SB 729 coverage", "state fertility insurance mandate map 2026") remain dominated by clinic explainers (RESOLVE, Laurel Fertility, Gen 5, Center for Reproduction, SCRC, LegalClarity) and existing maps (INCIID, Maven Clinic, Ichelon, Medstork, Family Inceptions, MAP). No new high-ranking map competitors observed.
+
+**Source URLs**
+- https://www.dmhc.ca.gov/LicensingReporting/HealthPlanLicensing/AllPlanLetters.aspx
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/APL25-021ImplementationofSenateBill729(2024)-REVISED(10_5_2026).pdf
+- https://www.dmhc.ca.gov/Portals/0/Docs/OPL/SB729FrequentlyAskedQuestions.pdf
+- https://www.blueshieldca.com/content/dam/bsca/en/broker/unauth/documents/SB729-FAQs-External.pdf
+- https://www.deseret.com/politics/2026/12/17/utah-governor-proposes-loan-program-for-ivf-but-will-not-apply-to-everyone-like-in-california/
+- https://inciid.org/wp-content/uploads/inciid-fertility-map.html
+- https://www.mavenclinic.com/lp/ivf-map
+
+**Content gaps / keyword opportunities**
+- Continued opportunity on clear medical-vs-elective egg freezing distinction under SB 729 / APL, with plan-type eligibility (large group mandatory, small group offer, self-funded exempt, CalPERS 2027).
+- Storage duration (5 years large / 1 year small), donor cohort minimums (3 cohorts of ≥8 oocytes), and surrogate screening coverage remain under-detailed relative to top-ranking clinic pages.
+- Map differentiation: source-cited timelines and ERISA/self-funded callouts continue to be a strength vs. many competitor maps.
+
+**Suggested next action**
+- No urgent map update required. Optional short blog or tooltip: "SB 729 status check (Dec 2026): 2026 rules unchanged; October APL revisions apply from July 2027 renewals."
+
+---
+
 ## 2026-12-12
 
 **New findings**
