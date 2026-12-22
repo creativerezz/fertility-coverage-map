@@ -1,5 +1,30 @@
 # SEO Research Log – Fertility Coverage Map
 
+## 2026-12-22
+
+**New findings**
+- No material changes to California SB 729, DMHC guidance, or other state fertility insurance mandates since the 2026-12-18 entry. DMHC APL 25-021 remains the October 5, 2026 revised version (effective for contracts issued/amended/renewed on or after July 1, 2027). Companion FAQ unchanged. Blue Shield of California SB 729 External FAQ remains the October 13, 2026 update noting the APL revision.
+- No new California legislation, court rulings, or major national news identified affecting fertility insurance mandates or egg freezing coverage. A December 21, 2026 U.S. District Court decision on Title X family planning funds (vacating certain HHS funding priorities) is unrelated to state insurance mandates.
+- Top Google results for target queries ("does California insurance cover egg freezing 2026", "SB 729 coverage", "state fertility insurance mandate map 2026") continue to be dominated by clinic explainers (RESOLVE, Laurel Fertility, Gen 5, Center for Reproduction, SCRC, LegalClarity) and existing maps (INCIID, Maven Clinic, Ichelon, Medstork, Family Inceptions). No new high-ranking map competitors observed.
+
+**Source URLs**
+- https://dmhc.ca.gov/Portals/0/Docs/OPL/APL25-021ImplementationofSenateBill729(2024)-REVISED(10_5_2026).pdf
+- https://www.blueshieldca.com/content/dam/bsca/en/broker/unauth/documents/SB729-FAQs-External.pdf
+- https://jrreport.wordandbrown.com/2026/10/27/update-on-californias-sb-729-infertility-and-ivf-coverage-requirement-what-brokers-need-to-know/
+- https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-major-victory-protecting-title-x-family-planning
+- https://inciid.org/wp-content/uploads/inciid-fertility-map.html
+- https://www.mavenclinic.com/lp/ivf-map
+
+**Content gaps / keyword opportunities**
+- Persistent opportunity to clarify medical vs. elective egg freezing under SB 729 / APL, plan-type eligibility (large group mandatory, small group offer, self-funded/ERISA exempt, CalPERS July 2027), and storage duration differences.
+- Donor cohort minimums, surrogate medical services, and prohibited denials (e.g., prior sterilization for medical reasons) remain under-detailed relative to top-ranking clinic pages.
+- Map differentiation via source citations, timelines, and ERISA callouts continues to be a strength.
+
+**Suggested next action**
+- No urgent map update required. Optional short blog or status note: "SB 729 status check (Dec 22, 2026): 2026 rules unchanged; October APL revisions apply from July 2027 renewals."
+
+---
+
 ## 2026-12-18
 
 **New findings**
